@@ -1,0 +1,31 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "page",
+  "shape": "Portfolio Grid",
+  "theme": "ink",
+  "axes": "light/grotesk-sans/chromatic-teal",
+  "hero": "Ledge",
+  "nav": "edge-aligned",
+  "footer": "colophon block",
+  "imagery": "photographs, user own 40, natural",
+  "photos": [],
+  "entry": "index.html",
+  "sections": [
+   "hero",
+   "portfolio grid",
+   "rows (planners)",
+   "table (compare)",
+   "steps",
+   "rows (faq)",
+   "contact close"
+  ],
+  "signature": "the forty signs, filterable, opened full size",
+  "waived": [
+   "22"
+  ],
+  "prompt": "Udaipur neon sign workshop for destination weddings and event planners, delivered in a day",
+  "date": "2026-11-27"
+ }
+]
